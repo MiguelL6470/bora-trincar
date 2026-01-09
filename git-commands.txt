@@ -1,0 +1,40 @@
+# Comandos Git para executar manualmente
+# Copie e cole estes comandos no seu terminal WSL
+
+# 1. Verificar status
+git status
+
+# Se não estiver inicializado:
+git init
+
+# 2. Verificar .gitignore está protegendo arquivos sensíveis
+git status --ignored | grep -E "\.env|node_modules" || echo "Arquivos sensíveis protegidos ✓"
+
+# 3. Adicionar todos os arquivos
+git add .
+
+# 4. Verificar o que será commitado
+git status
+
+# 5. Fazer commit
+git commit -m "feat: Landing page Bora Trincar - Projeto de exemplo para portfólio
+
+- Landing page profissional desenvolvida com Next.js 15
+- React 18, TypeScript, TailwindCSS e Framer Motion
+- Design responsivo e otimizado para SEO
+- Sistema de tracking configurável
+- Captura de leads via API
+- Todos os dados sensíveis protegidos via variáveis de ambiente"
+
+# 6. Verificar se já existe remote
+git remote -v
+
+# 7. Se não existir, adicionar (SUBSTITUA SEU_USUARIO):
+git remote add origin https://github.com/SEU_USUARIO/bora-trincar.git
+
+# 8. Renomear branch para main
+git branch -M main
+
+# 9. Fazer push
+git push -u origin main
+

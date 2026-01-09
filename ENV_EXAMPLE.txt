@@ -1,0 +1,27 @@
+# Variáveis de Ambiente - Bora Trincar
+# Copie este arquivo para .env.local e preencha com seus valores reais
+# IMPORTANTE: NUNCA commite o arquivo .env.local no Git!
+
+# URL do site
+NEXT_PUBLIC_SITE_URL=https://bora-trincar.vercel.app
+
+# URLs de checkout (exemplo - substitua pelos seus links)
+NEXT_PUBLIC_CHECKOUT_URL=#planos
+NEXT_PUBLIC_CHECKOUT_URL_ANUAL=#planos
+NEXT_PUBLIC_CHECKOUT_URL_UNICO=#planos
+
+# Google Tag Manager (opcional)
+NEXT_PUBLIC_GTM_ID=
+
+# Meta Pixel / Facebook Pixel (opcional)
+NEXT_PUBLIC_META_PIXEL_ID=
+
+# Google Search Console Verification (opcional)
+NEXT_PUBLIC_GOOGLE_VERIFICATION=
+
+# Resend API - Captura de Email (opcional)
+RESEND_API_KEY=
+RESEND_FROM_EMAIL=
+RESEND_TO_EMAIL=
+RESEND_AUDIENCE_ID=
+

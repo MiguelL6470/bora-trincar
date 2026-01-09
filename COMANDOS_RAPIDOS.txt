@@ -1,0 +1,21 @@
+# COPIE E COLE ESTES COMANDOS NO SEU TERMINAL (um por vez):
+
+# 1. Corrigir permissões WSL
+git config --global --add safe.directory "$(pwd)"
+
+# 2. Adicionar arquivos
+git add .
+
+# 3. Fazer commit
+git commit -m "feat: Landing page Bora Trincar - Projeto de exemplo para portfólio" -m "- Landing page profissional desenvolvida com Next.js 15" -m "- React 18, TypeScript, TailwindCSS e Framer Motion" -m "- Design responsivo e otimizado para SEO" -m "- Sistema de tracking configurável" -m "- Captura de leads via API" -m "- Todos os dados sensíveis protegidos via variáveis de ambiente"
+
+# 4. Renomear branch
+git branch -M main
+
+# 5. Verificar commit
+git log --oneline -1
+
+# DEPOIS, criar repositório no GitHub e executar:
+# git remote add origin https://github.com/SEU_USUARIO/bora-trincar.git
+# git push -u origin main
+
