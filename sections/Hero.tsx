@@ -1,11 +1,11 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import HotmartButton from '@/components/HotmartButton'
+import CheckoutButton from '@/components/CheckoutButton'
 
 export default function Hero() {
-  // Link de checkout Hotmart - Plano Anual (mais popular)
-  const hotmartCheckoutUrl = 'https://pay.hotmart.com/I39214669L?off=giwjs57c&checkoutMode=10&bid=1758046069195&_hi=eyJjaWQiOiIxNzYyMjE5Mzc2NTM1NDA5NTg2NzkzNzY1ODkzODAwIiwiYmlkIjoiMTc2MjIxOTM3NjUzNTQwOTU4Njc5Mzc2NTg5MzgwMCIsInNpZCI6ImY0NTMwMjcxNTk0MzQ1MzlhMDI5ZGNkM2M2ODEzZjY2In0=.1762253343033'
+  // Link de checkout - Plano Anual (mais popular)
+  const checkoutUrl = process.env.NEXT_PUBLIC_CHECKOUT_URL_ANUAL || '#planos'
 
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-primary-50 via-white to-accent-50 pt-20">
@@ -50,9 +50,9 @@ export default function Hero() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.6, duration: 0.6 }}
             >
-              <HotmartButton href={hotmartCheckoutUrl} variant="primary">
+              <CheckoutButton href={checkoutUrl} variant="primary">
                 Começar Agora
-              </HotmartButton>
+              </CheckoutButton>
               <a
                 href="#funcionalidades"
                 className="btn-secondary text-center"

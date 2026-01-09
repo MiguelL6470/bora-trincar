@@ -1,0 +1,17 @@
+# COMANDOS PARA CORRIGIR BUILD E FAZER PUSH
+
+# 1. Adicionar todas as mudanças
+git add -A
+
+# 2. Verificar o que será commitado
+git status --short
+
+# 3. Fazer commit das correções
+git commit -m "fix: Corrigir imports e remover referências ao HotmartButton" -m "- Atualizar sections/Hero.tsx para usar CheckoutButton" -m "- Atualizar sections/CTA.tsx para usar CheckoutButton" -m "- Remover URLs hardcoded do Hotmart" -m "- Usar variáveis de ambiente para checkout URLs" -m "- Corrigir referências ao nome antigo SimboraFit para Bora Trincar"
+
+# 4. Fazer push
+git push origin main
+
+# OU execute o script:
+# bash FIX_AND_PUSH.sh
+

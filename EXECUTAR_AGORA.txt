@@ -1,0 +1,25 @@
+# COMANDOS PARA EXECUTAR AGORA
+
+## 1. Remover remote atual (se existir)
+git remote remove origin
+
+## 2. Tentar criar repositório via GitHub CLI (se tiver instalado):
+gh repo create bora-trincar --public --description "Landing page profissional desenvolvida com Next.js 15" --source=. --remote=origin --push
+
+## OU criar manualmente no GitHub e depois executar:
+
+## 3. Adicionar remote
+git remote add origin https://github.com/MiguelL6470/bora-trincar.git
+
+## 4. Verificar remote
+git remote -v
+
+## 5. Fazer push
+git push -u origin main
+
+## SE DER ERRO DE AUTENTICAÇÃO:
+# Execute: gh auth login
+# Ou use SSH em vez de HTTPS:
+# git remote set-url origin git@github.com:MiguelL6470/bora-trincar.git
+# git push -u origin main
+

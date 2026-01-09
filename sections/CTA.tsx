@@ -1,11 +1,11 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import HotmartButton from '@/components/HotmartButton'
+import CheckoutButton from '@/components/CheckoutButton'
 
 export default function CTA() {
-  // Link de checkout Hotmart - Plano Anual (mais popular)
-  const hotmartCheckoutUrl = 'https://pay.hotmart.com/I39214669L?off=giwjs57c&checkoutMode=10&bid=1758046069195&_hi=eyJjaWQiOiIxNzYyMjE5Mzc2NTM1NDA5NTg2NzkzNzY1ODkzODAwIiwiYmlkIjoiMTc2MjIxOTM3NjUzNTQwOTU4Njc5Mzc2NTg5MzgwMCIsInNpZCI6ImY0NTMwMjcxNTk0MzQ1MzlhMDI5ZGNkM2M2ODEzZjY2In0=.1762253343033'
+  // Link de checkout - Plano Anual (mais popular)
+  const checkoutUrl = process.env.NEXT_PUBLIC_CHECKOUT_URL_ANUAL || '#planos'
 
   return (
     <section className="section-padding bg-gradient-to-r from-primary-600 to-accent-600">
@@ -21,15 +21,15 @@ export default function CTA() {
             Pronto para Começar Sua Transformação?
           </h2>
           <p className="text-xl mb-8 text-primary-50">
-            Não perca mais tempo. Junte-se a centenas de pessoas que já transformaram suas vidas com o SimboraFit.
+            Não perca mais tempo. Junte-se a centenas de pessoas que já transformaram suas vidas com o Bora Trincar.
           </p>
-          <HotmartButton
-            href={hotmartCheckoutUrl}
+          <CheckoutButton
+            href={checkoutUrl}
             className="bg-white text-primary-600 hover:bg-gray-100 hover:text-primary-700"
             variant="primary"
           >
             Garantir Minha Vaga Agora
-          </HotmartButton>
+          </CheckoutButton>
           <p className="text-sm mt-6 text-primary-100">
             ✓ Garantia de 7 dias • ✓ Acesso imediato • ✓ Suporte completo
           </p>
