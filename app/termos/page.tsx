@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Termos e Condições',
-  description: 'Termos e condições de uso do SimboraFit',
+  description: 'Termos e condições de uso do Bora Trincar',
 }
 
 export default function TermosPage() {
@@ -15,7 +15,7 @@ export default function TermosPage() {
           <section className="mb-8">
             <h2 className="text-2xl font-semibold text-gray-800 mb-4">1. Aceitação dos Termos</h2>
             <p className="text-gray-600 leading-relaxed">
-              Ao acessar e utilizar o SimboraFit, você concorda em cumprir e estar vinculado aos seguintes termos e condições de uso. 
+              Ao acessar e utilizar o Bora Trincar, você concorda em cumprir e estar vinculado aos seguintes termos e condições de uso. 
               Se você não concorda com alguma parte destes termos, não deve utilizar nosso serviço.
             </p>
           </section>
@@ -23,7 +23,7 @@ export default function TermosPage() {
           <section className="mb-8">
             <h2 className="text-2xl font-semibold text-gray-800 mb-4">2. Descrição do Serviço</h2>
             <p className="text-gray-600 leading-relaxed">
-              O SimboraFit oferece um programa completo de emagrecimento e transformação corporal, incluindo treinos em casa, 
+              O Bora Trincar oferece um programa completo de emagrecimento e transformação corporal, incluindo treinos em casa, 
               orientações nutricionais e suporte através de plataforma digital. Os conteúdos são fornecidos para fins educacionais 
               e de orientação.
             </p>
@@ -40,7 +40,7 @@ export default function TermosPage() {
           <section className="mb-8">
             <h2 className="text-2xl font-semibold text-gray-800 mb-4">4. Política de Reembolso</h2>
             <p className="text-gray-600 leading-relaxed">
-              O SimboraFit oferece garantia de 7 dias para novos clientes, conforme política da plataforma Hotmart. 
+              O Bora Trincar oferece garantia de 7 dias para novos clientes, conforme política da plataforma Hotmart. 
               Solicitações de reembolso devem ser feitas através da plataforma dentro do prazo estipulado.
             </p>
           </section>
@@ -48,7 +48,7 @@ export default function TermosPage() {
           <section className="mb-8">
             <h2 className="text-2xl font-semibold text-gray-800 mb-4">5. Uso do Conteúdo</h2>
             <p className="text-gray-600 leading-relaxed">
-              Todo o conteúdo disponibilizado é de propriedade intelectual do SimboraFit e está protegido por direitos autorais. 
+              Todo o conteúdo disponibilizado é de propriedade intelectual do Bora Trincar e está protegido por direitos autorais. 
               É proibida a reprodução, distribuição ou comercialização sem autorização prévia por escrito.
             </p>
           </section>
@@ -56,7 +56,7 @@ export default function TermosPage() {
           <section className="mb-8">
             <h2 className="text-2xl font-semibold text-gray-800 mb-4">6. Limitação de Responsabilidade</h2>
             <p className="text-gray-600 leading-relaxed">
-              O SimboraFit não se responsabiliza por lesões que possam ocorrer durante a prática dos exercícios. 
+              O Bora Trincar não se responsabiliza por lesões que possam ocorrer durante a prática dos exercícios. 
               Recomenda-se consultar um médico antes de iniciar qualquer programa de exercícios. Os resultados podem variar 
               de acordo com cada indivíduo.
             </p>

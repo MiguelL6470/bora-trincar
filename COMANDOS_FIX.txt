@@ -7,7 +7,7 @@ git add -A
 git status --short
 
 # 3. Fazer commit das correções
-git commit -m "fix: Corrigir imports e remover referências ao HotmartButton" -m "- Atualizar sections/Hero.tsx para usar CheckoutButton" -m "- Atualizar sections/CTA.tsx para usar CheckoutButton" -m "- Remover URLs hardcoded do Hotmart" -m "- Usar variáveis de ambiente para checkout URLs" -m "- Corrigir referências ao nome antigo SimboraFit para Bora Trincar"
+git commit -m "fix: Corrigir imports e remover referências ao HotmartButton" -m "- Atualizar sections/Hero.tsx para usar CheckoutButton" -m "- Atualizar sections/CTA.tsx para usar CheckoutButton" -m "- Remover URLs hardcoded do Hotmart" -m "- Usar variáveis de ambiente para checkout URLs" -m "- Corrigir referências de marca para Bora Trincar"
 
 # 4. Fazer push
 git push origin main

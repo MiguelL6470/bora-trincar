@@ -18,7 +18,7 @@ git status --short
 # Fazer commit
 echo ""
 echo "💾 Criando commit..."
-git commit -m "fix: Corrigir imports e remover referências ao HotmartButton" -m "- Atualizar sections/Hero.tsx para usar CheckoutButton" -m "- Atualizar sections/CTA.tsx para usar CheckoutButton" -m "- Remover URLs hardcoded do Hotmart" -m "- Usar variáveis de ambiente para checkout URLs" -m "- Corrigir referências ao nome antigo SimboraFit para Bora Trincar"
+git commit -m "fix: Corrigir imports e remover referências ao HotmartButton" -m "- Atualizar sections/Hero.tsx para usar CheckoutButton" -m "- Atualizar sections/CTA.tsx para usar CheckoutButton" -m "- Remover URLs hardcoded do Hotmart" -m "- Usar variáveis de ambiente para checkout URLs" -m "- Corrigir referências de marca para Bora Trincar"
 
 echo ""
 echo "✅ Commit criado com sucesso!"
@@ -42,4 +42,3 @@ else
     echo "   git remote add origin https://github.com/MiguelL6470/bora-trincar.git"
     echo "   git push -u origin main"
 fi
-

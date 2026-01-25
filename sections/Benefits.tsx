@@ -53,7 +53,7 @@ export default function Benefits() {
           transition={{ duration: 0.6 }}
         >
           <h2 className="text-4xl md:text-5xl font-bold font-display text-gray-900 mb-4">
-            Por Que Escolher o <span className="text-primary-600">SimboraFit</span>?
+            Por Que Escolher o <span className="text-primary-600">Bora Trincar</span>?
           </h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
             Um programa completo que combina tudo que você precisa para transformar seu corpo

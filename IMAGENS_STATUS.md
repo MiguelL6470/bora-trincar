@@ -30,7 +30,7 @@
 - **Prioridade**: Alta (para SEO e compartilhamento social)
 
 **Sugestão**: Criar uma imagem com:
-- Logo da Simbora Fit
+- Logo da Bora Trincar
 - Título: "Transforme Seu Corpo em Casa"
 - Cores da marca (vermelho/preto)
 - Texto destacando benefícios principais
@@ -107,4 +107,3 @@ Todas as imagens são otimizadas automaticamente pelo Next.js:
 ---
 
 **Última atualização**: Após implementação das imagens disponíveis
-

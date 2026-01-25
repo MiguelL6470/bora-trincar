@@ -1,6 +1,6 @@
-# 📝 COPYWRITING COMPLETO - SIMBORA FIT
+# 📝 COPYWRITING COMPLETO - BORA TRINCAR
 
-Este documento contém todos os textos prontos para serem utilizados na landing page do SimboraFit. Os textos seguem a estrutura de funil: **dor → solução → prova → oferta → urgência**.
+Este documento contém todos os textos prontos para serem utilizados na landing page do Bora Trincar. Os textos seguem a estrutura de funil: **dor → solução → prova → oferta → urgência**.
 
 ---
 
@@ -100,7 +100,7 @@ Pessoas reais. Transformações reais. Histórias inspiradoras.
 **Nome:** João Santos  
 **Idade:** 28 anos  
 **Resultado:** Ganhou 12kg de massa magra  
-**Texto:** "Como tinha pouco espaço em casa, pensei que não conseguiria. Mas o método SimboraFit me mostrou que dá pra trincar sem academia. Os treinos são progressivos e o suporte é sensacional!"
+**Texto:** "Como tinha pouco espaço em casa, pensei que não conseguiria. Mas o método Bora Trincar me mostrou que dá pra trincar sem academia. Os treinos são progressivos e o suporte é sensacional!"
 
 ### Depoimento 3
 **Nome:** Ana Costa  
